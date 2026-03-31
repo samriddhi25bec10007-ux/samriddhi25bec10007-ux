@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi there! I'm Samriddhi Singh 👋
 
-<!--
-**samriddhi25bec10007-ux/samriddhi25bec10007-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Academic Profile
+* Name: Samriddhi Singh
+* Branch:Electronics and Communication Engineering 
+* Year: First Year 
 
-Here are some ideas to get you started:
+# Learning Goals
+I am passionate about exploring the intersection of power electronics and Artificial Intelligence, and I hope to master the application of foundation models and transfer learning to solve complex engineering challenges.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+# Tech Stack & Interests
+* Languages:Python, Prolog.
+* Fields: Circuit Analysis, Machine Learning, Logic Programming
+
+
+### 🤝 Let's Connect
+* [LinkedIn](https://www.linkedin.com/in/samriddhi-singh-9076a0394/?skipRedirect=true)
+
+
+
